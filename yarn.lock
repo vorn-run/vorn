@@ -1550,7 +1550,7 @@ __metadata:
   resolution: "@vornrun/connector-sdk@workspace:packages/connector-sdk"
   dependencies:
     esbuild: "npm:^0.28.2"
-    tar: "npm:^7.5.22"
+    tar: "npm:^8.0.2"
     tsup: "npm:^9.0.0"
     typescript: "npm:^6.0.3"
   bin:
