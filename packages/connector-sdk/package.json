@@ -34,8 +34,7 @@
     "build": "tsup"
   },
   "dependencies": {
-    "esbuild": "^0.28.2",
-    "tar": "^7.5.22"
+    "esbuild": "^0.28.2"
   },
   "devDependencies": {
     "tsup": "^9.0.0",
